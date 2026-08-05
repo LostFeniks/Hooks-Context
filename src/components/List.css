@@ -1,0 +1,48 @@
+.list-container {
+  padding: 20px;
+}
+
+.list-title {
+  font-size: 18px;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.user-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.user-item {
+  padding: 12px 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+  color: #333;
+  border-left: 3px solid transparent;
+}
+
+.user-item:hover {
+  background-color: #e8e8e8;
+}
+
+.user-item.active {
+  background-color: #e3f2fd;
+  border-left-color: #1976d2;
+  font-weight: 500;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px 20px;
+  color: #666;
+}
+
+.error {
+  text-align: center;
+  padding: 40px 20px;
+  color: #d32f2f;
+  background-color: #ffebee;
+  border-radius: 4px;
+}
